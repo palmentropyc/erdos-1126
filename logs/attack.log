@@ -1,0 +1,10 @@
+all functions with 4 cells, values (-1, 0, 1, 2) on [0,1): smallest density 1/4 = 0.2500
+all functions with 6 cells, values (-1, 0, 1, 2) on [0,1): smallest density 1/4 = 0.2500
+all functions with 8 cells, values (-1, 0, 1) on [0,1): smallest density 1/4 = 0.2500
+all functions with 11 cells, values (0, 1) on [0,1): smallest density 61/242 = 0.2521
+all functions with 12 cells, values (0, 1) on [0,1): smallest density 1/4 = 0.2500
+annealing, 18 cells: smallest density found 1/4
+annealing, 24 cells: smallest density found 1/4
+annealing, 30 cells: smallest density found 1/4
+control: on the discrete group (1/3)Z the smallest density is 2/9 (must be 2/9)
+0 failures [], 1 s

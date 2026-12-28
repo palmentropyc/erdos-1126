@@ -1,0 +1,26 @@
+ok    nearest integer: density of E is 1/4 (grid 2)
+ok    nearest integer: density of E is 1/4 (grid 6)
+ok    nearest integer: density of E is 1/4 (grid 10)
+ok    nearest integer: density of E is 1/4 (grid 24)
+ok    indicator, integer values, eps=1/30: density of E is 3e-5e^2
+ok    indicator, values mod 2, eps=1/30: density of E is 3e-6e^2
+ok    indicator, integer values, eps=1/15: density of E is 3e-5e^2
+ok    indicator, values mod 2, eps=1/15: density of E is 3e-6e^2
+ok    indicator, integer values, eps=1/10: density of E is 3e-5e^2
+ok    indicator, values mod 2, eps=1/10: density of E is 3e-6e^2
+ok    indicator, integer values, eps=1/12: density of E is 3e-5e^2
+ok    indicator, values mod 2, eps=1/12: density of E is 3e-6e^2
+ok    indicator, integer values, eps=7/60: density of E is 3e-5e^2
+ok    indicator, values mod 2, eps=7/60: density of E is 3e-6e^2
+ok    indicator, integer values, eps=1/10: density of E is 3e-5e^2
+ok    indicator, values mod 2, eps=1/10: density of E is 3e-6e^2
+ok    Z/2, 12 cells: 4096 functions, 13 with density < 1/4, 0 violations, 10 non-zero equality cases
+ok    Z/2, 20 cells: 1048576 functions, 173 with density < 1/4, 0 violations, 138 non-zero equality cases
+ok    Z/3, 11 cells: 177147 functions, 23 with density < 1/4, 0 violations, 18 non-zero equality cases
+ok    Z/3, 13 cells: 1594323 functions, 27 with density < 1/4, 0 violations, 22 non-zero equality cases
+ok    Z/4, 11 cells: 4194304 functions, 34 with density < 1/4, 0 violations, 9 non-zero equality cases
+ok    control: with "<= 1/4" instead of "< 1/4" the statement is false (2 violations, Z/2, 12 cells)
+ok    control: on Z/9 (not connected), values in Z/3, the statement is false: 6 functions with density 2/9 that differ from every homomorphism in 6 of 9 points
+ok    joint majority step: 8825 cases with |C| > n^2/2 (1757 of them with density of E above 2/9), 0 wrong
+ok    control: without the condition on C the conclusion fails: on Z/9 g = [0, 0, 1, 1, 1, 2, 2, 2, 0] is defined everywhere, g(x+1) = g(x)+g(1) fails for x in [1, 4, 7], where |C| = [9, 9, 9] < 81/2
+0 failures, 12 s
